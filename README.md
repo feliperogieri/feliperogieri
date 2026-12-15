@@ -1,6 +1,6 @@
 # Felipe Rogieri
 
-**`Estudante de Informática`**
+**`Aprendiz em Facilities e Estudante de Informática`**
 
 Tenho 17 anos e sou de Campinas, São Paulo, Brasil. Atualmente, estou cursando o 3º ano do Ensino Médio integrado ao curso técnico em Informática no Colégio Politécnico Bento Quirino.
 
